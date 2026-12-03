@@ -6,9 +6,9 @@
 
 const CONFIG = {
   // Displayed in the browser tab and page header
-  title: "Merletz Go",
+  title: "Merletz Go Shortlinks",
   // Subtitle shown next to the title in the header (set to null to hide)
-  subtitle: "Link Shortener",
+  subtitle: "Merletz Go",
   // Emoji or icon string shown beside the title (set to null to hide)
   emoji: "🔗",
 
