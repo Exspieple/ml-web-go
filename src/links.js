@@ -5,7 +5,7 @@ const REDIRECTS = {
     description: 'Das war 2025 PDF'
   },
   'dw2026': {
-    url: '',
+    url: 'https://drive.google.com/file/d/1OObmuo1UTB7kXusgfslGAF72TvKon_b2/view',
     description: 'Das war 2026 PDF'
   }
 };
